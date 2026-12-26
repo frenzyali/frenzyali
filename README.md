@@ -5,6 +5,15 @@
 I build and run CI/CD pipelines, containerized deployments, and infrastructure automation in production.
 EduQual Level 6 Diploma in Artificial Intelligence & Operations (Distinction).
 
+### Featured project: rust-vp
+A clean, VLC-style video player for Windows, written in Rust. Light on memory, with a mini player, seek previews, subtitles and a sleep timer.
+
+**[Download](https://github.com/frenzyali/rust-vp/releases/latest)** · **[Code](https://github.com/frenzyali/rust-vp)**
+
+Built with [Shahmeer](https://github.com/shahmeerA1). I work on the app, UI, installer and CI/CD.
+
+<a href="https://github.com/frenzyali/rust-vp"><img src="https://raw.githubusercontent.com/frenzyali/rust-vp/main/assets/screenshots/tour.gif" alt="Animated tour of rust-vp: subtitles, playback speed, playlist" width="860"></a>
+
 ### Projects
 - [observability-stack](https://github.com/frenzyali/observability-stack): Docker Compose monitoring stack with Prometheus, Alertmanager and Grafana as code, unit-tested alert rules, SLO burn-rate alerts, and an end-to-end test in CI that fires real alerts.
 - [aws-terraform-3tier](https://github.com/frenzyali/aws-terraform-3tier): Production-style 3-tier AWS infrastructure in Terraform (VPC, ALB, ASG, RDS, remote state) with credential-free CI scanning.
